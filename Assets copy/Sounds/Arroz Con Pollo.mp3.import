@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cc0oq1lgf1kpr"
+path="res://.godot/imported/Arroz Con Pollo.mp3-c096acb3fb06f8d2c0d6887309bd8e6e.mp3str"
+
+[deps]
+
+source_file="res://Assets copy/Sounds/Arroz Con Pollo.mp3"
+dest_files=["res://.godot/imported/Arroz Con Pollo.mp3-c096acb3fb06f8d2c0d6887309bd8e6e.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,68 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1770574244
+icon.svg::CompressedTexture2D::6258717087412012490::1770573977::1770574245::1::::<><><>0<>0<>1f8c0908be4683b3123dc05e2f3ce6a8<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://Assets/::1770573977
+::res://Assets copy/::1770574008
+::res://Assets copy/Fonts/::1770574008
+LuckiestGuy-Regular.ttf::FontFile::5815882876514818004::1747039846::1770574245::1::::<><><>0<>0<>86c3238cdda198d940ab9cabea810175<>res://.godot/imported/LuckiestGuy-Regular.ttf-3eaa59c5a2e0f1d5b3aee646e6f2f72c.fontdata::
+::res://Assets copy/Images/::1770574008
+BetterBF_Banner_sq.PNG::CompressedTexture2D::6879665167181411482::1755777033::1770574246::1::::<><><>0<>0<>f438a4401437dc1f1155f57b80943423<>res://.godot/imported/BetterBF_Banner_sq.PNG-04ece02c791c153465f0d8756b4bd921.ctex::
+free_-_skybox_cliffside_0.hdr::CompressedTexture2D::6123807908276741981::1746687111::1770574246::1::::<><><>0<>0<>661be185ed2fd4500e226b42a42d6eaf<>res://.godot/imported/free_-_skybox_cliffside_0.hdr-1e68ad156dd267aa68a25f07b783f4e4.bptc.ctex::
+Splash.png::CompressedTexture2D::6083617608274732791::1755777021::1770574245::1::::<><><>0<>0<>7a76d63f15ee0b1401034116176cd63f<>res://.godot/imported/Splash.png-ced446f0178c777412a51173f7abb3ae.ctex::
+::res://Assets copy/Models/::1770574008
+::res://Assets copy/Models/Kenney/::1770574008
+character-female-a.glb::PackedScene::8477818818290153291::1746768833::1770574246::1::::<><><>0<>0<>d6603ce0bf23609ae61420bf3172029a<>res://.godot/imported/character-female-a.glb-8890ace134fb65b06430851c405180b4.scn::uid://gybkwipvfvfa::::res://Assets copy/Models/Kenney/Textures/colormap.png
+::res://Assets copy/Models/Kenney/Textures/::1770574008
+colormap.png::CompressedTexture2D::470757871439398230::1746768833::1770574245::1::::<><><>0<>0<>6ec45172524f21ebc17ca6bcadfee1f3<>res://.godot/imported/colormap.png-f1eb8df8861db82b9201e8208752fd18.s3tc.ctex::
+::res://Assets copy/Models/Platforms/::1770574008
+3leyer.platform.round.pink.glb::PackedScene::9105855769107720946::1746780455::1770574247::1::::<><><>0<>0<>4f52e006f6504da7bb111e6a7fbd1f4d<>res://.godot/imported/3leyer.platform.round.pink.glb-a011f865633082199e1c5561ce935b4e.scn::
+bouncerplatform1.glb::PackedScene::3508774616612280143::1746780455::1770574247::1::::<><><>0<>0<>eac3ff6dfb672fe6c2013f3c86000e11<>res://.godot/imported/bouncerplatform1.glb-153da5e19a8d6ae058d137e4361f624f.scn::
+bouncerplatform.glb::PackedScene::4437206384578299157::1746780455::1770574247::1::::<><><>0<>0<>aa791cab07f0966d63104e92b3ea8b76<>res://.godot/imported/bouncerplatform.glb-28f55922639da3ac711fce5b5adbb534.scn::
+island.platform.wave.glb::PackedScene::1434027949547593805::1746780455::1770574247::1::::<><><>0<>0<>d74ee99711eace92a95284e3b6993c11<>res://.godot/imported/island.platform.wave.glb-594377005040c871a8b767175324e079.scn::
+island.platfrom.short.white.glb::PackedScene::4671338521242091821::1746780455::1770574247::1::::<><><>0<>0<>72d3379699a9305787a9494f5ecf0801<>res://.godot/imported/island.platfrom.short.white.glb-c6c47e8dc120af9474e2e54a0cc7ff45.scn::
+::res://Assets copy/Sounds/::1770574008
+Arroz Con Pollo.mp3::AudioStreamMP3::4965708491995250647::1756328536::1770574245::1::::<><><>0<>0<>0f2a5825fb1ff9b0955193ec04ff15a5<>res://.godot/imported/Arroz Con Pollo.mp3-c096acb3fb06f8d2c0d6887309bd8e6e.mp3str::
+Land1.wav::AudioStreamWAV::6055068138080575644::1746801946::1770574246::1::::<><><>0<>0<>c12ae16cddf7fdd6cf8092ad70e98fbf<>res://.godot/imported/Land1.wav-d954d8bc54e5409267f0977aef55cc8f.sample::
+Land2.wav::AudioStreamWAV::6015836826073158216::1746801946::1770574246::1::::<><><>0<>0<>2222589e21df04fd181691d4e92ef772<>res://.godot/imported/Land2.wav-5c7a64ded84ee26e3b291e2e6f9fbfc2.sample::
+Land3.wav::AudioStreamWAV::1876832501876819927::1746801946::1770574246::1::::<><><>0<>0<>7249851d371b5cdf34e65ee4d6713502<>res://.godot/imported/Land3.wav-9cf18c04195c5589cdcdea4d6d98caf0.sample::
+Land4.wav::AudioStreamWAV::3440328544108944545::1746801946::1770574246::1::::<><><>0<>0<>8ca91a9d3fd6f8678efaefd94f86126a<>res://.godot/imported/Land4.wav-07e3adbd0b2ab942ed2f017e35bc7d95.sample::
+Land5.wav::AudioStreamWAV::3084502586289969453::1746801946::1770574246::1::::<><><>0<>0<>ec71153e51e4a7f58e9a97f5c38b2fb8<>res://.godot/imported/Land5.wav-9b63d059824847a4e5f87f8efd1dc619.sample::
+LongFall.wav::AudioStreamWAV::3037391988976422648::1746801946::1770574246::1::::<><><>0<>0<>a2e9c045432079790d9e79e6f89956bd<>res://.godot/imported/LongFall.wav-4cab67530413321ecca873159102713e.sample::
+::res://Classes copy/::1770574008
+HighScoreResource.gd::GDScript::2310213302176601756::1747047567::0::1::::HighScoreResource<>Resource<><>0<>0<><>::
+::res://Globals copy/::1770574008
+SignalHub.gd::GDScript::3163768480495895052::1747047766::0::1::::<>Node<><>0<>0<><>::
+::res://Resources copy/::1770574008
+3LeyerPlatformMesh.tres::ArrayMesh::3190654905728453641::1757931541::0::1::::<><><>0<>0<><>::
+BouncerPlatform1Mesh.tres::ArrayMesh::7227028380683386066::1757931541::0::1::::<><><>0<>0<><>::
+BouncerPlatformMesh.tres::ArrayMesh::3286876338842284382::1757931541::0::1::::<><><>0<>0<><>::
+IceIslandPlatformMesh.tres::ArrayMesh::5413390902981463282::1757931541::0::1::::<><><>0<>0<><>::
+IslanPlatformMesh.tres::ArrayMesh::7967450878081946398::1757931541::0::1::::<><><>0<>0<><>::
+LabelWhite48.tres::LabelSettings::4657966869072408737::1747048445::0::1::::<><><>0<>0<><>::uid://co4i0g5xhb3w7::::res://Assets/Fonts/LuckiestGuy-Regular.ttf
+PlatformThreeLayerCollision.tres::ConvexPolygonShape3D::2141164638233970181::1746783965::0::1::::<><><>0<>0<><>::
+::res://Scenes copy/::1770574008
+::res://Scenes copy/Game/::1770574008
+Game.gd::GDScript::6034344141853095445::1747049985::0::1::::<>Node<><>0<>0<><>::
+Game.tscn::PackedScene::3092239722906390046::1757931541::0::1::::<><><>0<>0<><>::uid://ctiohsd17o2pd::::res://Assets/Images/free_-_skybox_cliffside_0.hdr<>uid://cr8c1b7dl536h::::res://Scenes/Game/Game.gd<>uid://dx52nvpd8psit::::res://Scenes/Player/Player.tscn<>uid://2c3w37kjr18o::::res://Scenes/Spawner/Spawner.tscn<>uid://b2uapohnaai21::::res://Scenes/PlayerCam/PlayerCam.tscn<>uid://cc0oq1lgf1kpr::::res://Assets/Sounds/Arroz Con Pollo.mp3<>uid://c8r42rrxyr1mj::::res://Scenes/Hud/Hud.tscn
+::res://Scenes copy/Hud/::1770574008
+Hud.gd::GDScript::3652077873318953304::1747049789::0::1::::<>Control<><>0<>0<><>::
+Hud.tscn::PackedScene::7125977558722359601::1747296996::0::1::::<><><>0<>0<><>::uid://bsbdgoqnijc0w::::res://Scenes/Hud/Hud.gd<>uid://b7mmbfclahxuf::::res://Resources/LabelWhite48.tres<>uid://co4i0g5xhb3w7::::res://Assets/Fonts/LuckiestGuy-Regular.ttf
+HudExample.tscn::PackedScene::6591688073927764341::1747039168::0::1::::<><><>0<>0<><>::
+::res://Scenes copy/Platform/::1770574008
+Platform.gd::GDScript::4638227864978783630::1746774541::0::1::::Platform<>Node3D<><>0<>0<><>::
+Platform.tscn::PackedScene::9159000769826203572::1747296997::0::1::::<><><>0<>0<><>::uid://b7c162gl317p7::::res://Scenes/Platform/Platform.gd
+PlatformBackup.tscn::PackedScene::6044467506582050875::1746781057::0::1::::<><><>0<>0<><>::uid://b7c162gl317p7::::res://Scenes/Platform/Platform.gd
+PlatformBouncer1.tscn::PackedScene::4296283368733240418::1746785257::0::1::::<><><>0<>0<><>::uid://d3qxn0v0bt03q::::res://Scenes/Platform/Platform.tscn<>uid://da73dpnh8drf3::::res://Resources/BouncerPlatform1Mesh.tres
+PlatformBouncer.tscn::PackedScene::5686556141758680035::1746785118::0::1::::<><><>0<>0<><>::uid://d3qxn0v0bt03q::::res://Scenes/Platform/Platform.tscn<>uid://bm3gmxjva6g8m::::res://Resources/BouncerPlatformMesh.tres
+PlatformIsland.tscn::PackedScene::626614597392364219::1747296997::0::1::::<><><>0<>0<><>::uid://d3qxn0v0bt03q::::res://Scenes/Platform/Platform.tscn<>uid://dlrq0tg14ve35::::res://Resources/IslanPlatformMesh.tres
+PlatformIslandShort.tscn::PackedScene::4052895055369816005::1746785244::0::1::::<><><>0<>0<><>::uid://d3qxn0v0bt03q::::res://Scenes/Platform/Platform.tscn<>uid://cjej00ntsrdio::::res://Resources/IceIslandPlatformMesh.tres
+PlatformThreeLayer.tscn::PackedScene::2305689201427077671::1746785268::0::1::::<><><>0<>0<><>::uid://d3qxn0v0bt03q::::res://Scenes/Platform/Platform.tscn<>uid://blptvc44f5pi4::::res://Resources/3LeyerPlatformMesh.tres
+::res://Scenes copy/Player/::1770574008
+Player.gd::GDScript::1450011296636139048::1756111776::0::1::::Player<>CharacterBody3D<><>0<>0<><>::
+Player.tscn::PackedScene::8837200487844734739::1756111655::0::1::::<><><>0<>0<><>::uid://uwnqegg7dl2o::::res://Scenes/Player/Player.gd<>uid://csjec8ifge45m::::res://Assets/Sounds/Land1.wav<>uid://cryd7omk5sg85::::res://Assets/Sounds/Land2.wav<>uid://10fflusyhb0j::::res://Assets/Sounds/Land3.wav<>uid://bparydaht3sg4::::res://Assets/Sounds/Land4.wav<>uid://bj7fko3fj4lon::::res://Assets/Sounds/Land5.wav<>uid://bjjlnxburalwq::::res://Assets/Sounds/LongFall.wav
+::res://Scenes copy/PlayerCam/::1770574008
+PlayerCam.gd::GDScript::4639215691708196040::1746818978::0::1::::<>Camera3D<><>0<>0<><>::
+PlayerCam.tscn::PackedScene::4322834550640948016::1746783911::0::1::::<><><>0<>0<><>::uid://b7djg7tl4nh0c::::res://Scenes/PlayerCam/PlayerCam.gd
+::res://Scenes copy/Spawner/::1770574008
+Spawner.gd::GDScript::641239437848820107::1746805959::0::1::::<>Node<><>0<>0<><>::
+Spawner.tscn::PackedScene::1900968417552988592::1747296997::0::1::::<><><>0<>0<><>::uid://jevecs1yabf4::::res://Scenes/Spawner/Spawner.gd<>uid://735mnd0jqhil::::res://Scenes/Platform/PlatformThreeLayer.tscn<>uid://i6sisaf7y1wh::::res://Scenes/Platform/PlatformIsland.tscn<>uid://b2hffoiuftnnm::::res://Scenes/Platform/PlatformBouncer1.tscn<>uid://cnau0pwl4pt4v::::res://Scenes/Platform/PlatformBouncer.tscn<>uid://bx0iubm2618a8::::res://Scenes/Platform/PlatformIslandShort.tscn
