@@ -1,0 +1,358 @@
+[gd_scene format=3 uid="uid://c06ce0jxqjdll"]
+
+[node name="Hud" type="ColorRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.782326, 0.232076, 0.530593, 0.498039)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 48
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 48
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 6
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 48
+
+[node name="ColorRect" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer4"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect2" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer4"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect3" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer4"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="ColorRect4" type="ColorRect" parent="MarginContainer/VBoxContainer/HBoxContainer4"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(1, 0.313726, 1, 0.639216)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -146.0
+offset_bottom = 146.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 48
+
+[node name="GridContainer" type="GridContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 5
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect17" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect19" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect20" type="ColorRect" parent="HBoxContainer/GridContainer"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="GridContainer2" type="GridContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 5
+
+[node name="ColorRect" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect11" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect12" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect13" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect14" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect15" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect16" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect17" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect18" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect19" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)
+
+[node name="ColorRect20" type="ColorRect" parent="HBoxContainer/GridContainer2"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+color = Color(0.14411, 0.312301, 0.763782, 1)

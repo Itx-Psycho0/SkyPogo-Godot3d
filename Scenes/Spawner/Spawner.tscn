@@ -1,0 +1,14 @@
+[gd_scene load_steps=7 format=3 uid="uid://2c3w37kjr18o"]
+
+[ext_resource type="Script" uid="uid://jevecs1yabf4" path="res://Scenes/Spawner/Spawner.gd" id="1_v83ff"]
+[ext_resource type="PackedScene" uid="uid://735mnd0jqhil" path="res://Scenes/Platform/PlatformThreeLayer.tscn" id="2_denu4"]
+[ext_resource type="PackedScene" uid="uid://i6sisaf7y1wh" path="res://Scenes/Platform/PlatformIsland.tscn" id="2_pcghw"]
+[ext_resource type="PackedScene" uid="uid://b2hffoiuftnnm" path="res://Scenes/Platform/PlatformBouncer1.tscn" id="3_n0n2f"]
+[ext_resource type="PackedScene" uid="uid://cnau0pwl4pt4v" path="res://Scenes/Platform/PlatformBouncer.tscn" id="4_cd6n5"]
+[ext_resource type="PackedScene" uid="uid://bx0iubm2618a8" path="res://Scenes/Platform/PlatformIslandShort.tscn" id="5_ncssj"]
+
+[node name="Spawner" type="Node"]
+script = ExtResource("1_v83ff")
+platform_scenes = Array[PackedScene]([ExtResource("3_n0n2f"), ExtResource("4_cd6n5"), ExtResource("2_pcghw"), ExtResource("5_ncssj"), ExtResource("2_denu4")])
+
+[node name="PlatformIsland" parent="." instance=ExtResource("2_pcghw")]

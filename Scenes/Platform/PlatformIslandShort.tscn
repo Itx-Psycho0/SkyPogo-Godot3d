@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://bx0iubm2618a8"]
+
+[ext_resource type="PackedScene" uid="uid://d3qxn0v0bt03q" path="res://Scenes/Platform/Platform.tscn" id="1_pbnme"]
+[ext_resource type="ArrayMesh" uid="uid://cjej00ntsrdio" path="res://Resources/IceIslandPlatformMesh.tres" id="2_6k7qa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yavsv"]
+size = Vector3(2.89258, 1.45032, 2.87683)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pbnme"]
+height = 0.161682
+radius = 1.12
+
+[node name="PlatformIslandShort" instance=ExtResource("1_pbnme")]
+
+[node name="MeshInstance3D" parent="." index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.419, 0)
+mesh = ExtResource("2_6k7qa")
+
+[node name="CollisionShape3D" parent="StaticBody3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00683594, -0.677185, 0.0145874)
+shape = SubResource("BoxShape3D_yavsv")
+
+[node name="CollisionShape3D" parent="PlayerDetector" index="0"]
+shape = SubResource("CylinderShape3D_pbnme")

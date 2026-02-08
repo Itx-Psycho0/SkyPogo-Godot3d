@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://cnau0pwl4pt4v"]
+
+[ext_resource type="PackedScene" uid="uid://d3qxn0v0bt03q" path="res://Scenes/Platform/Platform.tscn" id="1_rmqg4"]
+[ext_resource type="ArrayMesh" uid="uid://bm3gmxjva6g8m" path="res://Resources/BouncerPlatformMesh.tres" id="2_bjkbn"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rmqg4"]
+height = 0.67041
+radius = 1.35107
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_bjkbn"]
+height = 0.161682
+radius = 0.865
+
+[node name="PlatformBouncer" instance=ExtResource("1_rmqg4")]
+
+[node name="MeshInstance3D" parent="." index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.332248, 0)
+mesh = ExtResource("2_bjkbn")
+
+[node name="CollisionShape3D" parent="StaticBody3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.350342, 0)
+shape = SubResource("CylinderShape3D_rmqg4")
+
+[node name="CollisionShape3D" parent="PlayerDetector" index="0"]
+shape = SubResource("CylinderShape3D_bjkbn")
